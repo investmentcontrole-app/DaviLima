@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://kaiquedevvs.github.io/testedavi/sitemap.xml
