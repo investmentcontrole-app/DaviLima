@@ -1,4 +1,4 @@
-# Davi Lima · iGreen Energy — versão 5
+# Davi Lima · iGreen Energy — versão 6
 
 Website estático em HTML, CSS e JavaScript. Todos os arquivos ficam na raiz para facilitar o upload pelo navegador do GitHub. Não há instalação, servidor de aplicação ou serviço pago.
 
@@ -56,4 +56,4 @@ O relatório NOTAS-V3.md descreve os cenários e o refinamento do retrato.
 
 ## Capa de compartilhamento
 
-A imagem capa-compartilhamento-v5.jpg e os metadados Open Graph estão configurados para https://kaiquedevvs.github.io/testedavi/. Envie todos os arquivos à raiz do repositório. Se o endereço mudar, execute node configure-seo.cjs https://seu-endereco/ e envie os arquivos atualizados. A prévia depende da plataforma e do cache. O Instagram pode não exibir prévias de links em todos os contextos.
+A imagem capa-compartilhamento-v6.jpg e os metadados Open Graph estão configurados para https://investmentcontrole-app.github.io/DaviLima/. Envie todos os arquivos à raiz do repositório. Se o endereço mudar, execute node configure-seo.cjs https://seu-endereco/ e envie os arquivos atualizados. A prévia depende da plataforma e do cache. O Instagram pode não exibir prévias de links em todos os contextos.

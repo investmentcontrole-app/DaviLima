@@ -14,7 +14,7 @@ const file = path.join(__dirname, "index.html");
 let html = fs.readFileSync(file, "utf8");
 html = html.replace(/\s*<!-- SEO_PUBLICO -->[\s\S]*?<!-- FIM_SEO_PUBLICO -->/g, "");
 html = html.replace(/^\s*<meta (?:property="og:|name="twitter:)[^>]*>\s*$/gm, "");
-const image = escape(url + "capa-compartilhamento-v5.jpg");
+const image = escape(url + "capa-compartilhamento-v6.jpg");
 const block = `  <!-- SEO_PUBLICO -->
   <link rel="canonical" href="${escape(url)}">
   <meta property="og:type" content="website">
